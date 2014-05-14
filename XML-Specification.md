@@ -30,7 +30,7 @@ _Snippet_
 ```
 
 | Attribute |            Purpose            |
-|:---------:|:-----------------------------:|
+|:----------|:------------------------------|
 | imagePath | Relative path to sprite atlas |
 
 ###SubTexture
@@ -41,7 +41,7 @@ _Snippet_
 ```
 
 | Attribute |            Purpose            |
-|:---------:|:-----------------------------:|
+|:----------|:------------------------------|
 | name      | Filename of subsprite         |
 | x         | Horizontal position of origin |
 | y         | Vertical position of origin   |
