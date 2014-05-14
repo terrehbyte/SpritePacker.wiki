@@ -1,4 +1,6 @@
 Example XML Document
+--------------------
+
 ```XML
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <TextureAtlas imagePath="atlas.png">
@@ -16,3 +18,34 @@ Example XML Document
   <SubTexture name="Player_Right3" x="214" y="0" width="16" height="31" />
 </TextureAtlas>
 ```
+
+Explanation of Attributes
+-------------------------
+
+###TextureAtlas
+
+_Snippet_
+```xml
+<TextureAtlas imagePath="atlas.png">
+```
+
+| Attribute |            Purpose            |
+|:---------:|:-----------------------------:|
+| imagePath | Relative path to sprite atlas |
+
+###SubTexture
+
+_Snippet_
+```xml
+<SubTexture name="Player_Back1" x="0" y="0" width="22" height="30" />
+```
+
+| Attribute |            Purpose            |
+|:---------:|:-----------------------------:|
+| name      | Filename of subsprite         |
+| x         | Horizontal position of origin |
+| y         | Vertical position of origin   |
+| width     | Pixel width of subsprite      |
+| height    | Pixel height of subsprite     |
+
+Note that the origin is the absolute top-left of the subsprite.
