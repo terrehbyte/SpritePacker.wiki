@@ -5,6 +5,6 @@ If you wish to contribute, please make pull requests that will then be reviewed 
 **Table Of Contents**
 
 1. [Quick Start Guide](./Quick-Start-Guide)
-2. User's Guide
+2. [User's Guide](./User's-Guide)
 3. XML Specification
 4. Known Issues
