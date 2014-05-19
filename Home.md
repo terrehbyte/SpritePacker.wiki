@@ -7,4 +7,5 @@ If you wish to contribute, please make pull requests that will then be reviewed 
 1. [Quick Start Guide](./Quick-Start-Guide)
 2. [User's Guide](./User's-Guide)
 3. [XML Specification](./XML-Specification)
-4. Known Issues
+4. [Known Issues](./Known-Issues)
+5. [Dev Corner](./Dev-Corner)
