@@ -1,12 +1,12 @@
-![](http://i.imgur.com/4ffEohb.png)
+[![Example Screenshot](./images/Screenshot.png)](./images/Screenshot.png)
 
-1. URI Box*
-    1. Displays a list of subsprites and their filenames.
+1. Filename List
+    1. Displays a list of subsprites and their name as printed in XML.
 2. Viewport
     1. Displays a preview of the resulting atlas.
 3. Add
     1. Opens a menu for importing sprites into the atlas.
-4. Remove*
+4. Remove
     1. Removes the selected subsprite from the list.
 5. Sort Method
     1. Pick the algorithm used to sort and arrange subsprites.
@@ -18,5 +18,3 @@
     1. Causes the viewport to display a preview the atlas before saving.
 9. Export
     1. Opens a menu for choosing where the atlas and its XML document will be saved to.
-
-_* denotes feature not yet implemented_
