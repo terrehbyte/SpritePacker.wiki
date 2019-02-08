@@ -22,7 +22,7 @@ Example XML Document
 Explanation of Attributes
 -------------------------
 
-###TextureAtlas
+### TextureAtlas
 
 _Snippet_
 ```xml
@@ -33,7 +33,7 @@ _Snippet_
 |:----------|:------------------------------|
 | imagePath | Relative path to sprite atlas |
 
-###SubTexture
+### SubTexture
 
 _Snippet_
 ```xml
